@@ -5,21 +5,21 @@
 class Alpamon < Formula
   desc "Secure server agent for Alpacon"
   homepage "https://github.com/alpacax/alpamon"
-  version "2.11.2"
+  version "2.11.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alpacax/alpamon/releases/download/v2.11.2/alpamon-2.11.2-darwin-amd64.tar.gz"
-      sha256 "a0fe50dbed923ea2b6db1ffb6b83bda3d0d483ef0b51c59178f966dc2af7e9e7"
+      url "https://github.com/alpacax/alpamon/releases/download/v2.11.3/alpamon-2.11.3-darwin-amd64.tar.gz"
+      sha256 "a837bd3a2bb90cc0457dff743c5e7fec338268b1d927e67d2a0d6bbf7029b560"
 
       define_method(:install) do
         bin.install "alpamon"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alpacax/alpamon/releases/download/v2.11.2/alpamon-2.11.2-darwin-arm64.tar.gz"
-      sha256 "7e9e8ed1f75d3d60c14bfef0ba5e4f6dfb3730334a32df1df39b9a123e850063"
+      url "https://github.com/alpacax/alpamon/releases/download/v2.11.3/alpamon-2.11.3-darwin-arm64.tar.gz"
+      sha256 "da4d8ded183304b5517f1eabe6fe20edbf30217584dbb67be93b867cd90a76f5"
 
       define_method(:install) do
         bin.install "alpamon"
@@ -29,15 +29,15 @@ class Alpamon < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alpacax/alpamon/releases/download/v2.11.2/alpamon-2.11.2-linux-amd64.tar.gz"
-      sha256 "5c46cbaf780d8b42a66a19545aa183104579102a6b38ccb4de7d240d9218ed15"
+      url "https://github.com/alpacax/alpamon/releases/download/v2.11.3/alpamon-2.11.3-linux-amd64.tar.gz"
+      sha256 "22a65fc69db0a7589210a70470642b37c35f0101e8be109c8a69cf230996c8d8"
       define_method(:install) do
         bin.install "alpamon"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alpacax/alpamon/releases/download/v2.11.2/alpamon-2.11.2-linux-arm64.tar.gz"
-      sha256 "42442ca0d209caa51b2cd143585630582633dc8c809fb66ffd3d23886b5a7e67"
+      url "https://github.com/alpacax/alpamon/releases/download/v2.11.3/alpamon-2.11.3-linux-arm64.tar.gz"
+      sha256 "d513e01062e32ea9cb94db9fadc42a27b4b1ffdf56ee359056bb303caadc3a74"
       define_method(:install) do
         bin.install "alpamon"
       end
