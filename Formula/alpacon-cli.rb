@@ -5,12 +5,12 @@
 class AlpaconCli < Formula
   desc "Command-line client for Alpacon (Websh, exec, file transfer, tunnels)"
   homepage "https://github.com/alpacax/alpacon-cli"
-  version "1.23.0"
+  version "1.24.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.23.0/alpacon-1.23.0-darwin-amd64.tar.gz"
-      sha256 "435fc425daa1bc92057efa45ae1f26d1ab4899aba35205273fe47e3e40a807fa"
+      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.24.0/alpacon-1.24.0-darwin-amd64.tar.gz"
+      sha256 "7ad316d44198d9cbc311d740260fae17e1e715fc9f612f6422d79a767e8f85a4"
 
       define_method(:install) do
         bin.install "alpacon"
@@ -18,8 +18,8 @@ class AlpaconCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.23.0/alpacon-1.23.0-darwin-arm64.tar.gz"
-      sha256 "314a0e0119160e55ea635cab4e7c7148dda36b87ee8fea84937c1ef790d47f14"
+      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.24.0/alpacon-1.24.0-darwin-arm64.tar.gz"
+      sha256 "cb187c2aa1e91f51ab7ac2b46781e3a31a356e6051f3f069635b4ea7262e9398"
 
       define_method(:install) do
         bin.install "alpacon"
@@ -30,24 +30,24 @@ class AlpaconCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.23.0/alpacon-1.23.0-linux-amd64.tar.gz"
-      sha256 "5e23278a7082a53d3fe98eab96dc1dbed39d0808d4d19d2ecc166759ad594cef"
+      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.24.0/alpacon-1.24.0-linux-amd64.tar.gz"
+      sha256 "4c490e069b8e69ae9fc83cf2344997db4f6a88c053769c94313379f7b29cf169"
       define_method(:install) do
         bin.install "alpacon"
         generate_completions_from_executable(bin/"alpacon", "completion")
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.23.0/alpacon-1.23.0-linux-arm.tar.gz"
-      sha256 "8fd48b4b4234db0446b433d4f492a30f4c5bd81f25f0c311776be77e447da88f"
+      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.24.0/alpacon-1.24.0-linux-arm.tar.gz"
+      sha256 "f7d154c0e8c8cf45fda8327329464cdad9d1f3ca736d8a4cf93ba532c50be3e7"
       define_method(:install) do
         bin.install "alpacon"
         generate_completions_from_executable(bin/"alpacon", "completion")
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.23.0/alpacon-1.23.0-linux-arm64.tar.gz"
-      sha256 "ceb81dcaebae9b34037a66cadd69fccc509b45b3f16e816d56d6d52eec04d448"
+      url "https://github.com/alpacax/alpacon-cli/releases/download/v1.24.0/alpacon-1.24.0-linux-arm64.tar.gz"
+      sha256 "d393702d98c8ceacd16ba732182fd88a3c1fbd973332726868e3b245461993e6"
       define_method(:install) do
         bin.install "alpacon"
         generate_completions_from_executable(bin/"alpacon", "completion")
